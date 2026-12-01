@@ -8,18 +8,18 @@
   var PICK_LABEL = 'Pick a task';
   var ROWS = [
     [
-      ['Reach out to the man of God', 'reach'],
+      ['Reach out to us', 'reach'],
       ['Which of the book is your favorite?', 'favorite'],
       ['Scan QR code for donation details', 'qr'],
       ['Drop your invoice at WhatsApp', 'invoice'],
       ['Cannot Scan?', 'cannot']
     ],
     [
-      ['Vote at least', 'vote'],
+      ['Write reviews', 'vote'],
       ['What do you think about this platform', 'think'],
-      ['Learn something', 'learn'],
+      ['Learn about our ebooks', 'learn'],
       ['you will receive quick response', 'quick'],
-      ['Explore technology', 'explore']
+      ['Explore our best offers', 'explore']
     ]
   ];
   var BOOKS = [
